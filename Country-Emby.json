@@ -1,0 +1,30 @@
+{
+  "name": "国家地区图标",
+  "description": "透明背景、白色文字的国家/地区图标（333×333 PNG）",
+  "icons": [
+    {
+      "name": "中国大陆",
+      "url": "https://cdn.jsdelivr.net/gh/iFunmet/JSON@main/icons/CN.png"
+    },
+    {
+      "name": "美国",
+      "url": "https://cdn.jsdelivr.net/gh/iFunmet/JSON@main/icons/US.png"
+    },
+    {
+      "name": "日本",
+      "url": "https://cdn.jsdelivr.net/gh/iFunmet/JSON@main/icons/JP.png"
+    },
+    {
+      "name": "韩国",
+      "url": "https://cdn.jsdelivr.net/gh/iFunmet/JSON@main/icons/KR.png"
+    },
+    {
+      "name": "泰国",
+      "url": "https://cdn.jsdelivr.net/gh/iFunmet/JSON@main/icons/TH.png"
+    },
+    {
+      "name": "印度",
+      "url": "https://cdn.jsdelivr.net/gh/iFunmet/JSON@main/icons/IN.png"
+    }
+  ]
+}
