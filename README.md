@@ -11,7 +11,7 @@
 
 | 名称 | 文件 |
 | --- | --- |
-| 中国大陆 | icons/CN.png |
+| 内地 | icons/CN.png |
 | 美国 | icons/US.png |
 | 日本 | icons/JP.png |
 | 韩国 | icons/KR.png |
