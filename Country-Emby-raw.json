@@ -4,71 +4,71 @@
   "icons": [
     {
       "name": "中国大陆",
-      "url": "https://raw.githubusercontent.com/iFunmet/JSON/main/icons/CN.png"
+      "url": "https://raw.githubusercontent.com/iFunmet/JSON/main/icons/CN.png?v=2"
     },
     {
       "name": "美国",
-      "url": "https://raw.githubusercontent.com/iFunmet/JSON/main/icons/US.png"
+      "url": "https://raw.githubusercontent.com/iFunmet/JSON/main/icons/US.png?v=2"
     },
     {
       "name": "日本",
-      "url": "https://raw.githubusercontent.com/iFunmet/JSON/main/icons/JP.png"
+      "url": "https://raw.githubusercontent.com/iFunmet/JSON/main/icons/JP.png?v=2"
     },
     {
       "name": "韩国",
-      "url": "https://raw.githubusercontent.com/iFunmet/JSON/main/icons/KR.png"
+      "url": "https://raw.githubusercontent.com/iFunmet/JSON/main/icons/KR.png?v=2"
     },
     {
       "name": "泰国",
-      "url": "https://raw.githubusercontent.com/iFunmet/JSON/main/icons/TH.png"
+      "url": "https://raw.githubusercontent.com/iFunmet/JSON/main/icons/TH.png?v=2"
     },
     {
       "name": "印度",
-      "url": "https://raw.githubusercontent.com/iFunmet/JSON/main/icons/IN.png"
+      "url": "https://raw.githubusercontent.com/iFunmet/JSON/main/icons/IN.png?v=2"
     },
     {
       "name": "喜剧",
-      "url": "https://raw.githubusercontent.com/iFunmet/JSON/main/icons/comedy.png"
+      "url": "https://raw.githubusercontent.com/iFunmet/JSON/main/icons/comedy.png?v=2"
     },
     {
       "name": "动作",
-      "url": "https://raw.githubusercontent.com/iFunmet/JSON/main/icons/action.png"
+      "url": "https://raw.githubusercontent.com/iFunmet/JSON/main/icons/action.png?v=2"
     },
     {
       "name": "爱情",
-      "url": "https://raw.githubusercontent.com/iFunmet/JSON/main/icons/romance.png"
+      "url": "https://raw.githubusercontent.com/iFunmet/JSON/main/icons/romance.png?v=2"
     },
     {
       "name": "科幻",
-      "url": "https://raw.githubusercontent.com/iFunmet/JSON/main/icons/scifi.png"
+      "url": "https://raw.githubusercontent.com/iFunmet/JSON/main/icons/scifi.png?v=2"
     },
     {
       "name": "悬疑",
-      "url": "https://raw.githubusercontent.com/iFunmet/JSON/main/icons/mystery.png"
+      "url": "https://raw.githubusercontent.com/iFunmet/JSON/main/icons/mystery.png?v=2"
     },
     {
       "name": "恐怖",
-      "url": "https://raw.githubusercontent.com/iFunmet/JSON/main/icons/horror.png"
+      "url": "https://raw.githubusercontent.com/iFunmet/JSON/main/icons/horror.png?v=2"
     },
     {
       "name": "剧情",
-      "url": "https://raw.githubusercontent.com/iFunmet/JSON/main/icons/drama.png"
+      "url": "https://raw.githubusercontent.com/iFunmet/JSON/main/icons/drama.png?v=2"
     },
     {
       "name": "战争",
-      "url": "https://raw.githubusercontent.com/iFunmet/JSON/main/icons/war.png"
+      "url": "https://raw.githubusercontent.com/iFunmet/JSON/main/icons/war.png?v=2"
     },
     {
       "name": "犯罪",
-      "url": "https://raw.githubusercontent.com/iFunmet/JSON/main/icons/crime.png"
+      "url": "https://raw.githubusercontent.com/iFunmet/JSON/main/icons/crime.png?v=2"
     },
     {
       "name": "古装",
-      "url": "https://raw.githubusercontent.com/iFunmet/JSON/main/icons/costume.png"
+      "url": "https://raw.githubusercontent.com/iFunmet/JSON/main/icons/costume.png?v=2"
     },
     {
       "name": "武侠",
-      "url": "https://raw.githubusercontent.com/iFunmet/JSON/main/icons/wuxia.png"
+      "url": "https://raw.githubusercontent.com/iFunmet/JSON/main/icons/wuxia.png?v=2"
     }
   ]
 }
