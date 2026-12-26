@@ -1,6 +1,6 @@
 {
-  "name": "国家地区图标",
-  "description": "透明背景、白色文字的国家/地区图标（333×333 PNG）",
+  "name": "地区与题材图标",
+  "description": "透明背景、白色文字的地区/题材分类图标（333×333 PNG）",
   "icons": [
     {
       "name": "中国大陆",
@@ -25,6 +25,50 @@
     {
       "name": "印度",
       "url": "https://cdn.jsdelivr.net/gh/iFunmet/JSON@main/icons/IN.png"
+    },
+    {
+      "name": "喜剧",
+      "url": "https://cdn.jsdelivr.net/gh/iFunmet/JSON@main/icons/comedy.png"
+    },
+    {
+      "name": "动作",
+      "url": "https://cdn.jsdelivr.net/gh/iFunmet/JSON@main/icons/action.png"
+    },
+    {
+      "name": "爱情",
+      "url": "https://cdn.jsdelivr.net/gh/iFunmet/JSON@main/icons/romance.png"
+    },
+    {
+      "name": "科幻",
+      "url": "https://cdn.jsdelivr.net/gh/iFunmet/JSON@main/icons/scifi.png"
+    },
+    {
+      "name": "悬疑",
+      "url": "https://cdn.jsdelivr.net/gh/iFunmet/JSON@main/icons/mystery.png"
+    },
+    {
+      "name": "恐怖",
+      "url": "https://cdn.jsdelivr.net/gh/iFunmet/JSON@main/icons/horror.png"
+    },
+    {
+      "name": "剧情",
+      "url": "https://cdn.jsdelivr.net/gh/iFunmet/JSON@main/icons/drama.png"
+    },
+    {
+      "name": "战争",
+      "url": "https://cdn.jsdelivr.net/gh/iFunmet/JSON@main/icons/war.png"
+    },
+    {
+      "name": "犯罪",
+      "url": "https://cdn.jsdelivr.net/gh/iFunmet/JSON@main/icons/crime.png"
+    },
+    {
+      "name": "古装",
+      "url": "https://cdn.jsdelivr.net/gh/iFunmet/JSON@main/icons/costume.png"
+    },
+    {
+      "name": "武侠",
+      "url": "https://cdn.jsdelivr.net/gh/iFunmet/JSON@main/icons/wuxia.png"
     }
   ]
 }
